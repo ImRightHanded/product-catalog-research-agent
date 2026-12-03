@@ -1,0 +1,82 @@
+[
+  {
+    "query": "hex bolt m12 50",
+    "expected_id": "P-0001"
+  },
+  {
+    "query": "FST-HB-M12X50",
+    "expected_id": "P-0001"
+  },
+  {
+    "query": "18 watt led panel",
+    "expected_id": "P-0032"
+  },
+  {
+    "query": "heavy duty galvanised hex bolt m12",
+    "expected_id": "P-0002"
+  },
+  {
+    "query": "CBL-PVC-25",
+    "expected_id": "P-0011"
+  },
+  {
+    "query": "mcb 63 amp c curve",
+    "expected_id": "P-0024"
+  },
+  {
+    "query": "armoured cable 6mm",
+    "expected_id": "P-0022"
+  },
+  {
+    "query": "brass cable gland pg16",
+    "expected_id": "P-0018"
+  },
+  {
+    "query": "TORQMAX",
+    "expected_id": "P-0043"
+  },
+  {
+    "query": "wd40",
+    "expected_id": "P-0055"
+  },
+  {
+    "query": "elcb",
+    "expected_id": "P-0026"
+  },
+  {
+    "query": "hard hat with vents",
+    "expected_id": "P-0049"
+  },
+  {
+    "query": "rust loosener can",
+    "expected_id": "P-0055"
+  },
+  {
+    "query": "disposable hand protection",
+    "expected_id": "P-0050"
+  },
+  {
+    "query": "fluorescent worker jacket",
+    "expected_id": "P-0052"
+  },
+  {
+    "query": "spike arrestor for switchboard",
+    "expected_id": "P-0029"
+  },
+  {
+    "query": "dynabolt",
+    "expected_id": "P-0007"
+  },
+  {
+    "query": "tape measure 5m",
+    "expected_id": "P-0041"
+  },
+  {
+    "query": "8 way distribution board",
+    "expected_id": "P-0028"
+  },
+  {
+    "query": "steel toe boots size 7",
+    "expected_id": "P-0053"
+  }
+]

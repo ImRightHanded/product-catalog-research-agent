@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.json text eol=lf
+
+# Keep the original bytes of the recorded evaluation and demo evidence.
+/eval/results_before.json -text
+/eval/results_after.json -text
+/docs/demo.md -text

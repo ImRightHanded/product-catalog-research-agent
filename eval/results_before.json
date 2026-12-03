@@ -1,0 +1,272 @@
+{
+  "scoring_config": {
+    "word_weight": 0.65,
+    "token_coverage_weight": 0.6,
+    "semantic_weight": 0.5,
+    "keyword_weight": 0.25,
+    "exact_match_weight": 0.2,
+    "agreement_weight": 0.05,
+    "agreement_min_similarity": 0.1,
+    "minimum_relevance": 0.15,
+    "auto_select_threshold": 0.55,
+    "minimum_margin": 0.12
+  },
+  "fixture_sha256": {
+    "queries": "cb54994c9569b52b6e97a3aa3df9f58d5873fde0a37477b156586158effe3ea0",
+    "products": "9ca80e1e5c48bff839866b343a9400f66f459ae2481be95f865cb787fa2cbde1"
+  },
+  "environment": {
+    "python": "3.14.6",
+    "langchain": "1.0.4",
+    "langgraph": "1.0.3",
+    "langgraph-prebuilt": "1.0.2",
+    "scikit-learn": "1.9.1"
+  },
+  "metrics": {
+    "query_count": 20,
+    "top1_correct": 11,
+    "top1_incorrect": 9,
+    "top1_accuracy": 0.55,
+    "automatic_selections": 2,
+    "correct_automatic_selections": 2,
+    "incorrect_automatic_selections": 0,
+    "automatic_selection_accuracy": 1.0,
+    "needs_clarification": 11,
+    "no_results": 7,
+    "errors": 0,
+    "max_response_chars": 647
+  },
+  "failing_queries": [
+    "TORQMAX",
+    "wd40",
+    "elcb",
+    "hard hat with vents",
+    "rust loosener can",
+    "disposable hand protection",
+    "fluorescent worker jacket",
+    "spike arrestor for switchboard",
+    "dynabolt"
+  ],
+  "queries": [
+    {
+      "query": "hex bolt m12 50",
+      "expected_id": "P-0001",
+      "first_id": "P-0001",
+      "first_score": 0.3419,
+      "status": "needs_clarification",
+      "top1_correct": true,
+      "auto_selection": null,
+      "response_chars": 647,
+      "error": null
+    },
+    {
+      "query": "FST-HB-M12X50",
+      "expected_id": "P-0001",
+      "first_id": "P-0001",
+      "first_score": 0.6684,
+      "status": "selected",
+      "top1_correct": true,
+      "auto_selection": "correct",
+      "response_chars": 155,
+      "error": null
+    },
+    {
+      "query": "18 watt led panel",
+      "expected_id": "P-0032",
+      "first_id": "P-0032",
+      "first_score": 0.4088,
+      "status": "needs_clarification",
+      "top1_correct": true,
+      "auto_selection": null,
+      "response_chars": 366,
+      "error": null
+    },
+    {
+      "query": "heavy duty galvanised hex bolt m12",
+      "expected_id": "P-0002",
+      "first_id": "P-0002",
+      "first_score": 0.3591,
+      "status": "needs_clarification",
+      "top1_correct": true,
+      "auto_selection": null,
+      "response_chars": 646,
+      "error": null
+    },
+    {
+      "query": "CBL-PVC-25",
+      "expected_id": "P-0011",
+      "first_id": "P-0011",
+      "first_score": 0.6939,
+      "status": "selected",
+      "top1_correct": true,
+      "auto_selection": "correct",
+      "response_chars": 149,
+      "error": null
+    },
+    {
+      "query": "mcb 63 amp c curve",
+      "expected_id": "P-0024",
+      "first_id": "P-0024",
+      "first_score": 0.3974,
+      "status": "needs_clarification",
+      "top1_correct": true,
+      "auto_selection": null,
+      "response_chars": 441,
+      "error": null
+    },
+    {
+      "query": "armoured cable 6mm",
+      "expected_id": "P-0022",
+      "first_id": "P-0022",
+      "first_score": 0.3795,
+      "status": "needs_clarification",
+      "top1_correct": true,
+      "auto_selection": null,
+      "response_chars": 366,
+      "error": null
+    },
+    {
+      "query": "brass cable gland pg16",
+      "expected_id": "P-0018",
+      "first_id": "P-0018",
+      "first_score": 0.5092,
+      "status": "needs_clarification",
+      "top1_correct": true,
+      "auto_selection": null,
+      "response_chars": 365,
+      "error": null
+    },
+    {
+      "query": "TORQMAX",
+      "expected_id": "P-0043",
+      "first_id": "P-0042",
+      "first_score": 0.5887,
+      "status": "needs_clarification",
+      "top1_correct": false,
+      "auto_selection": null,
+      "response_chars": 369,
+      "error": null
+    },
+    {
+      "query": "wd40",
+      "expected_id": "P-0055",
+      "first_id": null,
+      "first_score": null,
+      "status": "no_results",
+      "top1_correct": false,
+      "auto_selection": null,
+      "response_chars": 146,
+      "error": null
+    },
+    {
+      "query": "elcb",
+      "expected_id": "P-0026",
+      "first_id": null,
+      "first_score": null,
+      "status": "no_results",
+      "top1_correct": false,
+      "auto_selection": null,
+      "response_chars": 146,
+      "error": null
+    },
+    {
+      "query": "hard hat with vents",
+      "expected_id": "P-0049",
+      "first_id": null,
+      "first_score": null,
+      "status": "no_results",
+      "top1_correct": false,
+      "auto_selection": null,
+      "response_chars": 146,
+      "error": null
+    },
+    {
+      "query": "rust loosener can",
+      "expected_id": "P-0055",
+      "first_id": null,
+      "first_score": null,
+      "status": "no_results",
+      "top1_correct": false,
+      "auto_selection": null,
+      "response_chars": 146,
+      "error": null
+    },
+    {
+      "query": "disposable hand protection",
+      "expected_id": "P-0050",
+      "first_id": "P-0029",
+      "first_score": 0.1818,
+      "status": "needs_clarification",
+      "top1_correct": false,
+      "auto_selection": null,
+      "response_chars": 290,
+      "error": null
+    },
+    {
+      "query": "fluorescent worker jacket",
+      "expected_id": "P-0052",
+      "first_id": null,
+      "first_score": null,
+      "status": "no_results",
+      "top1_correct": false,
+      "auto_selection": null,
+      "response_chars": 146,
+      "error": null
+    },
+    {
+      "query": "spike arrestor for switchboard",
+      "expected_id": "P-0029",
+      "first_id": null,
+      "first_score": null,
+      "status": "no_results",
+      "top1_correct": false,
+      "auto_selection": null,
+      "response_chars": 146,
+      "error": null
+    },
+    {
+      "query": "dynabolt",
+      "expected_id": "P-0007",
+      "first_id": null,
+      "first_score": null,
+      "status": "no_results",
+      "top1_correct": false,
+      "auto_selection": null,
+      "response_chars": 146,
+      "error": null
+    },
+    {
+      "query": "tape measure 5m",
+      "expected_id": "P-0041",
+      "first_id": "P-0041",
+      "first_score": 0.3879,
+      "status": "needs_clarification",
+      "top1_correct": true,
+      "auto_selection": null,
+      "response_chars": 364,
+      "error": null
+    },
+    {
+      "query": "8 way distribution board",
+      "expected_id": "P-0028",
+      "first_id": "P-0028",
+      "first_score": 0.4549,
+      "status": "needs_clarification",
+      "top1_correct": true,
+      "auto_selection": null,
+      "response_chars": 281,
+      "error": null
+    },
+    {
+      "query": "steel toe boots size 7",
+      "expected_id": "P-0053",
+      "first_id": "P-0053",
+      "first_score": 0.4435,
+      "status": "needs_clarification",
+      "top1_correct": true,
+      "auto_selection": null,
+      "response_chars": 273,
+      "error": null
+    }
+  ]
+}

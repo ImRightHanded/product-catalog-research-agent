@@ -1,0 +1,14 @@
+langchain==1.0.4
+langgraph==1.0.3
+langchain-groq==1.2.1
+groq==1.7.0
+scikit-learn==1.9.1
+pydantic==2.14.4
+
+# Pin the framework components exercised by the offline smoke tests.
+langchain-core==1.8.5
+langgraph-checkpoint==3.0.1
+# Prebuilt 1.0.13 imports runtime types that LangGraph 1.0.3 does not provide.
+langgraph-prebuilt==1.0.2
+# The 0.20.0 Windows extension was blocked by Application Control on the test machine.
+uuid-utils==0.12.0
